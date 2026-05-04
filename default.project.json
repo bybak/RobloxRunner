@@ -1,0 +1,44 @@
+{
+  "name": "IntoTheDeadStyle",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "src/ReplicatedStorage/Shared"
+      },
+      "RunnerAssets": {
+        "$className": "Folder",
+        "Zombies": { "$className": "Folder" },
+        "Viewmodels": { "$className": "Folder" }
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "StrafeInput": { "$className": "RemoteEvent" },
+        "RequestRestart": { "$className": "RemoteEvent" },
+        "FireWeapon": { "$className": "RemoteEvent" },
+        "SwitchWeapon": { "$className": "RemoteEvent" },
+        "ReloadWeapon": { "$className": "RemoteEvent" },
+        "ThrowGrenade": { "$className": "RemoteEvent" },
+        "GetLeaderboard": { "$className": "RemoteFunction" }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/ServerScriptService"
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Runner": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/Runner"
+        }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "$path": "src/StarterGui"
+    }
+  }
+}
